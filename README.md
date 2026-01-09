@@ -84,6 +84,6 @@ Each report includes:
 Aspiring Cybersecurity / Penetration Testing Specialist  
 
 - Focus areas: Web Application Security, API Security, Pentesting Automation
-- Certifications & Training: Google Cybersecurity Certificate, hands-on labs
+- Certifications & Training: Google Cybersecurity Certificate, eJPT, hands-on labs
 
 ---
